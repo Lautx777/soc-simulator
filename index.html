@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>SOC Simulator | Lautaro Poggi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>SOC Simulator</h1>
+    <p>Alertas simuladas para análisis L1</p>
+  </header>
+
+  <main>
+    <section class="alerts-container" id="alerts-container">
+      <!-- Las alertas se cargarán aquí desde main.js -->
+    </section>
+
+    <!-- Panel modal de análisis -->
+    <div id="analysis-modal" class="modal hidden">
+      <div class="modal-content">
+        <span id="close-modal" class="close">&times;</span>
+        <h2 id="alert-title"></h2>
+        <p><strong>Fecha:</strong> <span id="alert-date"></span></p>
+        <p><strong>Severidad:</strong> <span id="alert-severity"></span></p>
+        <h3>Logs</h3>
+        <pre id="alert-logs" class="logbox"></pre>
+        <h3>Análisis del analista</h3>
+        <p id="alert-analysis"></p>
+        <h3>Acciones recomendadas</h3>
+        <ul id="alert-actions"></ul>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
